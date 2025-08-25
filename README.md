@@ -37,3 +37,28 @@ This is a Salesforce DX project structured with best practices for development, 
    ```bash
    git clone https://github.com/vikrambagali/Salesforce.git
    cd Salesforce
+
+## Deployment & Development
+
+Authorize your Salesforce org:
+```bash
+sf org login web --alias myDevOrg
+```
+## Push metadata to your org:
+```bash
+sf project deploy start --target-org myDevOrg
+```
+## Code Formatting & Git Hooks
+
+Format code manually:
+
+```bash
+npm run formate
+```
+# Husky enforces Prettier on every commit automatically.
+## Running Tests (LWC)
+```bash
+npm test
+
+
+
