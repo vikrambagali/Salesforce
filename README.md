@@ -2,17 +2,38 @@
 
 Now that you’ve created a Salesforce DX project, what’s next? Here are some documentation resources to get you started.
 
-## How Do You Plan to Deploy Your Changes?
+# Salesforce DX Project
 
-Do you want to deploy a set of changes, or create a self-contained application? Choose a [development model](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models).
+This is a Salesforce DX project structured with best practices for development, version control, and testing, using SFDX, Jest, and Prettier.
 
-## Configure Your Salesforce DX Project
+##  Project Structure
 
-The `sfdx-project.json` file contains useful configuration information for your project. See [Salesforce DX Project Configuration](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_ws_config.htm) in the _Salesforce DX Developer Guide_ for details about this file.
+- **force-app/main/default/** – Contains Salesforce metadata (Apex classes, triggers, Lightning Web Components)
+- **sfdx-project.json** – Configures package directories and project namespace
+- **scripts/** – Custom automation or utility scripts (e.g., deployments, code formatting)
+- **Husky & Prettier** – Pre-commit hooks and formatting rules for code consistency
+- **Jest** – Salesforce LWC unit testing framework, configured via `jest.config.js`
+- **.gitignore**, `.prettierignore`, `.forceignore` – Ensures sensitive or generated files are excluded
 
-## Read All About It
+##  Features & Capabilities
 
-- [Salesforce Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
-- [Salesforce CLI Setup Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_intro.htm)
-- [Salesforce DX Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_intro.htm)
-- [Salesforce CLI Command Reference](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference.htm)
+- **Modular, source-driven development** via SFDX
+- **Code consistency** enforced through Prettier formatting and Husky hooks
+- **Automated testing** of Lightning Web Components using Jest
+- **Optional scripting** for deployment or other developer conveniences
+
+##  Tech Stack
+
+- Salesforce DX (SFDX)
+- Apex & Lightning Web Components (LWC)
+- Jest for testing
+- Prettier + Husky for code quality
+- Node.js (for scripts and dev tooling)
+
+##  Quick Start
+
+###  Setup
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/vikrambagali/Salesforce.git
+   cd Salesforce
