@@ -55,7 +55,7 @@ Format code manually:
 ```bash
 npm run formate
 ```
-# Husky enforces Prettier on every commit automatically.
+ Husky enforces Prettier on every commit automatically.
 ## Running Tests (LWC)
 ```bash
 npm test
